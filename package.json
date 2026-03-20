@@ -1,0 +1,76 @@
+{
+  "name": "code-clips",
+  "displayName": "Code Clips",
+  "description": "The ultimate snippet manager for developers.",
+  "publisher": "cocodrilette",
+  "version": "1.0.0",
+  "repository": {
+    "type": "url",
+    "url": "https://github.com/cocodrilette/code_clips"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "code-clips-manager",
+          "title": "Code Clips",
+          "icon": "media/icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "code-clips-manager": [
+        {
+          "type": "webview",
+          "id": "code-clips-explorer",
+          "name": "My Clips"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "code-clips.addClip",
+        "title": "Code Clips: Add New Clip"
+      },
+      {
+        "command": "code-clips.editClip",
+        "title": "Code Clips: Edit Clip"
+      },
+      {
+        "command": "code-clips.deleteClip",
+        "title": "Code Clips: Delete Clip"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test:unit": "mocha -r ts-node/register 'src/test/suite/**/*.test.ts'",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/mock-require": "^3.0.0",
+    "@types/node": "16.x",
+    "@types/vscode": "^1.75.0",
+    "@typescript-eslint/eslint-plugin": "^5.45.0",
+    "@typescript-eslint/parser": "^5.45.0",
+    "@vscode/vsce": "^2.19.0",
+    "eslint": "^8.28.0",
+    "mocha": "^11.7.5",
+    "mock-require": "^3.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^4.9.3"
+  }
+}

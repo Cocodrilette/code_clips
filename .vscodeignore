@@ -1,0 +1,14 @@
+.vscode/**
+.vscode-test/**
+out/**
+node_modules/**
+src/**
+.gitignore
+.vscodeignore
+tsconfig.json
+package-lock.json
+README.md
+media/icon.svg
+!dist/**
+!media/**
+!package.json
