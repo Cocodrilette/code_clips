@@ -3,7 +3,7 @@
   "displayName": "Code Clips",
   "description": "The ultimate snippet manager for developers.",
   "publisher": "cocodrilette",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "type": "url",
     "url": "https://github.com/cocodrilette/code_clips"
@@ -31,6 +31,7 @@
     "views": {
       "code-clips-manager": [
         {
+          "icon": "media/icon.svg",
           "type": "webview",
           "id": "code-clips-explorer",
           "name": "My Clips"
